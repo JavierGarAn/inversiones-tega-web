@@ -2288,20 +2288,21 @@
     {
       "id": "TG-VIA-003",
       "sku": "TG-VIA-003",
-      "name": "Barra retráctil amarillo/negro",
+      "name": "Barra Retráctil Amarillo / Negro (1.20 m – 2.10 m)",
       "cat": "senaleticas",
       "catName": "Señalización Vial",
       "subCat": "Señalización vial",
       "macroCat": "senaleticas",
-      "tag": "Seguridad Vial",
-      "price": 14.2,
-      "priceSinIgv": 12.03,
+      "tag": "Extensible · Para Conos",
+      "price": null,
+      "priceSinIgv": null,
       "unit": "Por unidad",
-      "desc": "Barra retráctil amarillo/negro. Elemento de señalización y delimitación de zonas de trabajo. Venta por unidad.",
+      "desc": "Barra telescópica retráctil de PVC amarillo/negro de alta visibilidad (extensible de 1.20 m hasta 2.10 m) con aros en los extremos para acoplar entre conos viales o cachacos y delimitar zonas de trabajo en obra. Venta por unidad.",
       "warning": true,
       "reviewNote": null,
       "stock": "En Stock / Despacho 24h",
-      "image": "/assets/products/tg-via-003.jpg"
+      "image": "/assets/products/tg-via-003.jpg?v=2",
+      "medidas": "Extensible de 1.20 m a 2.10 m"
     },
     {
       "id": "TG-VIA-004",
